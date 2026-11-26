@@ -1,0 +1,6 @@
+# Einzelne Aufnahmen: die App nutzt die gebündelten audio/bundle-*.mp3
+audio/*.mp3
+!audio/bundle-*.mp3
+
+.claude/
+__pycache__/
